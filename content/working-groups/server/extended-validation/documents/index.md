@@ -7,9 +7,11 @@ title: EV Guidelines for TLS Server Certificates
 
 ### Current Version
 
-[EV TLS Server Certificate Guidelines 2.0.4][204] – ([redlined][204r]) - adopted by Ballot [SC102][sc102]
+[EV TLS Server Certificate Guidelines 2.0.5][205] – ([redlined][205r]) - adopted by Ballot [SC105][sc105]
 
 ### Previous Versions
+
+[EV TLS Server Certificate Guidelines 2.0.4][204] – ([redlined][204r]) - adopted by Ballot [SC102][sc102]
 
 [EV TLS Server Certificate Guidelines 2.0.3][203] – ([redlined][203r]) - adopted by Ballot [SC87][sc87]
 
@@ -119,6 +121,9 @@ EV SSL Certificate Guidelines 1.4.1 – None (see [version 1.1 of the Baseline R
 [Erratum to Guidelines 1][123]
 [EV SSL Certificate Guidelines Draft 11][124] – valid through June 11, 2007
 
+[205]: CA-Browser-Forum-EV-Guidelines-2.0.5.pdf
+[205r]: CA-Browser-Forum-EV-Guidelines-2.0.5-redlined.pdf
+[sc105]: /2026/10/28/ballot-sc105-remove-high-risk-language-from-tls-br-and-evg/
 [204]: CA-Browser-Forum-EV-Guidelines-2.0.4.pdf
 [204r]: CA-Browser-Forum-EV-Guidelines-2.0.4-redlined.pdf
 [sc102]: /2026/07/14/ballot-sc-102-ev-domain-reuse-and-validity-alignment
