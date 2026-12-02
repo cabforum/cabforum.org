@@ -9,9 +9,11 @@ title: Baseline Requirements for TLS Server Certificates
 
 ### Current Version
 
-[CA-Browser-Forum TLS BR 2.3.1][TBR231] ([redlined][TBR231r]) – adopted by Ballot [SC104][sc104]
+[CA-Browser-Forum TLS BR 2.3.2][TBR232] ([redlined][TBR232r]) – adopted by Ballot [SC105][sc105]
 
 ### Previous Versions
+
+[CA-Browser-Forum TLS BR 2.3.1][TBR231] ([redlined][TBR231r]) – adopted by Ballot [SC104][sc104]
 
 [CA-Browser-Forum TLS BR 2.3.0][TBR230] ([redlined][TBR230r]) – adopted by Ballot [SC100][sc100]
 
@@ -237,7 +239,9 @@ title: Baseline Requirements for TLS Server Certificates
 
 [Baseline Requirements Draft 30b][227]
 
- 	
+[sc105]: /2026/10/28/ballot-sc105-remove-high-risk-language-from-tls-br-and-evg/
+[TBR232]: CA-Browser-Forum-TLS-BR-2.3.2.pdf
+[TBR232r]: CA-Browser-Forum-TLS-BR-2.3.2-redlined.pdf 	
 [sc104]: /2026/09/03/ballot-sc-104-set-presence-of-aia-extension-to-should-for-subscriber-certificates
 [TBR231]: CA-Browser-Forum-TLS-BR-2.3.1.pdf
 [TBR231r]: CA-Browser-Forum-TLS-BR-2.3.1-redlined.pdf
