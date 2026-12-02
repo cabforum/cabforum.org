@@ -9,10 +9,9 @@ title: Validation Subcommittee
 
 ## Officers
 
-Current Chair: Stephen Davidson
+## Officers
 
-Past Chairs: Tim Hollebeek, Corey Bonnell
-
+- **Chair**: Stephen Davidson ([DigiCert](https://digicert.com))
 
 ## Charter
 
