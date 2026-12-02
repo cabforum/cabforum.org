@@ -25,8 +25,8 @@ The goal of the SMCWG is to provide a framework where “reasonable assurance”
 
 ## Officers 
 
-**Chair**: Stephen Davidson ([DigiCert](https://www.digicert.com))  
-**Vice Chair**: Martijn Katerbarg ([Sectigo](https://www.sectigo.com))  
+**Chair**: Rebecca Kelley ([DigiCert](https://www.digicert.com))  
+**Vice Chair**: Sarah Sherrard ([Sectigo](https://www.sectigo.com))  
 
 ## Charter 
 
