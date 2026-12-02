@@ -12,8 +12,8 @@ title: Server Certificate Working Group
 
 ## Officers
 
-- **Chair**: Dimitris Zacharopoulos ([HARICA](https://harica.gr/))
-- **Vice Chair**: Wayne Thayer ([Fastly](https://www.fastly.com))
+- **Chair**: Stephen Davidson ([DigiCert](https://digicert.com))
+- **Vice Chair**: Tobias Josefowitz ([Opera](https://www.opera.com))
 
 ## Charter
 
