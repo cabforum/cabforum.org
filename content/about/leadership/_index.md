@@ -1,7 +1,7 @@
 ---
 aliases:
 - /leadership/
-date: 2013-08-31 03:01:56
+date: 2026-12-15 08:01:56
 title: Leadership
 ---
 
@@ -9,40 +9,42 @@ The CA/Browser Forum strives to be a consensus-driven organization. There is no 
 
 **[Past Chairs and Vice Chairs][2]**
 
+_Officer's term begins Dec 1, 2026 and ends Nov 30, 2028._
+
 ## Current CA/Browser Forum Chair and Vice Chair
 
-- Chairperson: Dean Coclin ([Digicert][7])
-- Vice-Chairperson: Tim Callan ([Sectigo][5])
+- Chairperson: Dimitris Zacharopoulos ([HARICA][3])
+- Vice-Chairperson: Karolina Ruszczyńska ([Certum][11])
 
-_Term begins Dec 1, 2024 and ends Nov 30, 2026._
 
 ## Server Certificate Working Group
 
-- Chairperson: Dimitris Zacharopoulos ([HARICA][3])
-- Vice-Chairperson: Wayne Thayer ([Fastly][9])
+- Chairperson: Stephen Davidson ([Digicert][7])
+- Vice-Chairperson: Tobias Josefowitz ([Opera][12])
 
-_Term begins Dec 1, 2024 and ends Nov 30, 2026._
 
 ## Code-Signing Certificate Working Group
 
 - Chairperson: Martijn Katerbarg ([Sectigo][5])
-- Vice-Chairperson: Thomas Zermeno ([SSL.com][10])
+- Vice-Chairperson: Dean Coclin ([Digicert][7])
 
-_Term begins Dec 1, 2024 and ends Nov 30, 2026._
 
 ## SMIME Certificate Working Group
 
-- Chairperson: Stephen Davidson ([Digicert][7])
-- Vice-Chairperson: Martijn Katerbarg ([Sectigo][5])
+- Chairperson: Rebecca Kelley ([Digicert][7])
+- Vice-Chairperson: Sarah Sherrard ([Sectigo][5])
 
-_Term begins Dec 1, 2024 and ends Nov 30, 2026._
 
 ## Network Security Working Group 
 
-- Chairperson: Clint Wilson ([Apple][8])
+- Chairperson: Aaron Poulsen ([SSL.com][10])
 - Vice-Chairperson: David Kluge ([Google Trust Services](https://pki.goog/))
+- 
 
-_Term begins Dec 1, 2024 and ends Nov 30, 2026._
+## Definitions and Glossary Working Group
+
+- Chairperson: Polina Glazyrina ([Sectigo][5])
+- Vice-Chairperson: Ben Wilson ([Mozilla][13])
 
 [1]: /about/bylaws-history/ "Bylaws"
 [2]: /about/leadership/past-chairs/
@@ -54,3 +56,6 @@ _Term begins Dec 1, 2024 and ends Nov 30, 2026._
 [8]: https://www.apple.com/
 [9]: https://www.fastly.com/
 [10]: https://www.ssl.com/
+[11]: https://www.certum.eu/en/
+[12]: https://www.opera.com/
+[13]: https://www.mozilla.org/
