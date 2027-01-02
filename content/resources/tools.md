@@ -65,6 +65,12 @@ Mozilla EV certificate checker – https://tls-observatory.services.mozilla.com/
 
 Sectigo – https://secure.sectigo.com/utilities/decodeCSR.html
 
+
+## Certificate Validity Planning
+
+
+[BuySSL SSL Reissue Calculator](https://www.buyssl.co.uk/ssl-tools/ssl-reissue-calculator/) – Estimate certificate reissue frequency and annual maintenance workload under the phased TLS certificate validity reductions.
+
 ## CA Information
 
 ### Status of each CA’s three test websites
